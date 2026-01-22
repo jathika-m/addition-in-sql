@@ -1,0 +1,26 @@
+-- Create the student table
+CREATE TABLE student (
+    id INT PRIMARY KEY,
+    name VARCHAR(40),
+    mark INT,
+    mark2 int
+);
+alter table student add department varchar(40);
+
+-- Insert multiple rows into the student table
+INSERT INTO student (id, name, mark,mark2,department) values
+(1, 'ari', 70,80,"cse"),
+(2, 'tamil', 45,70,"bme"),
+(3, 'sri', 90,60,"it"),
+(4, 'abi', 80,34,"cse"),
+(5, 'jathika', 100,90,"ece");
+--sum of marks
+select * ,mark+mark2 as "sum of marks" from student ;
+-- subtraction of marks
+select * ,mark-mark2 as "sum of marks" from student ;
+-- multiplication of marks
+select * ,mark*mark2 as "sum of marks" from student ;
+--division of marks returns quotient
+select * ,mark/mark2 as "sum of marks" from student ;
+-- moduls of mark returns remainder
+select * ,mark%mark2 as "sum of marks" from student ;
